@@ -1,0 +1,7 @@
+{
+  "name": "emaar-motors",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0"
+  }
+}

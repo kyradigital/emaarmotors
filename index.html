@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emaar Motors | Drive Your Ambition</title>
+<meta name="description" content="Browse the cars available at Emaar Motors and enquire directly.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#top" class="nav-logo"><img src="assets/logo-nav.webp" alt="Emaar Motors" width="520" height="115"></a>
+  <button class="menu" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+  <nav>
+    <a href="#top">Home</a><a href="#inventory">Inventory</a><a href="#buying">Buying options</a><a href="#contact">Contact</a>
+    <span class="social"></span>
+    <a class="btn" data-enquire href="#contact">Enquire</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <picture><source media="(max-width:760px)" srcset="assets/banner-mobile.jpg"><img class="hero-bg" src="assets/banner.jpg" alt=""></picture>
+  <h1><img src="assets/logo.webp" alt="Emaar Motors. Drive your ambition" width="1000" height="667"></h1>
+</section>
+
+<form class="wrap finder" id="finder">
+  <label>Make<select name="make"><option value="">Any make</option></select></label>
+  <label>Model<select name="model"><option value="">Any model</option></select></label>
+  <label>Year<select name="year"><option value="">Any year</option></select></label>
+  <label>Colour<select name="colour"><option value="">Any colour</option></select></label>
+  <label>Engine size<select name="engine"><option value="">Any size</option></select></label>
+  <button class="btn">Search</button>
+</form>
+
+<div class="wrap brands" id="brands" aria-label="Filter by make"></div>
+
+<main class="wrap section" id="inventory">
+  <div class="head">
+    <h2>Our inventory</h2>
+    <p id="count" aria-live="polite"></p>
+    <button id="clear" type="button" hidden>Clear filters</button>
+    <select id="sort" aria-label="Sort cars">
+      <option value="">Newest added</option>
+      <option value="low">Price: low to high</option>
+      <option value="high">Price: high to low</option>
+      <option value="year">Year: newest</option>
+      <option value="km">Mileage: lowest</option>
+    </select>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<section class="wrap pay" id="buying">
+  <h2>Buying options</h2>
+  <ul>
+    <li><b>Cash</b>Pay in full and drive away.</li>
+    <li><b>Bank finance</b>Buy your car with a bank loan.</li>
+    <li><b>Hire purchase</b>Pay in instalments.</li>
+  </ul>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="wrap"><h2>Visit the showroom</h2><div class="visit"><div class="rows" id="rows"></div><iframe class="map" title="Map to Emaar Motors" loading="lazy" src="https://maps.google.com/maps?cid=14893204253157728495&amp;output=embed"></iframe></div></div>
+</section>
+
+<footer class="wrap"><img src="assets/logo.webp" alt="" width="1000" height="667" loading="lazy"><span class="social"></span><p>© <span id="yr"></span> Emaar Motors</p></footer>
+
+<a class="float" href="#contact" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"></a>
+<button class="chat-btn" aria-label="Ask our assistant" aria-expanded="false" aria-controls="chat"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-8l-5 4v-4H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/><path d="M8 9h8M8 12.5h5"/></svg></button>
+<section id="chat" aria-label="Emaar Motors assistant" hidden>
+  <header><div><b>Emaar assistant</b><small>AI. Confirm details with our team.</small></div><button class="chat-close" aria-label="Close chat">×</button></header>
+  <div class="log" role="log" aria-live="polite"></div>
+  <form><input name="q" maxlength="500" autocomplete="off" placeholder="Ask about our cars" aria-label="Your message"><button class="btn">Send</button></form>
+</section>
+<dialog id="car" aria-labelledby="car-title"></dialog>
+<script src="cars.js"></script>
+<script src="main.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>

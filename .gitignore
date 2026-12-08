@@ -1,0 +1,4 @@
+node_modules
+.env
+.claude
+assets/cars/nissan-dayz-s-hybrid
